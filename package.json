@@ -1,0 +1,55 @@
+{
+  "name": "dsh-focus-marks",
+  "version": "1.9.17",
+  "author": "Jaysoso",
+  "description": "随手标注：在对话正文上划重点、写笔记、加同色旁注，并给左侧工作区与会话加颜色和 1–5 星评级；删除的标注可在恢复记录中保留 7 天。",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jaysocn/dsh-focus-marks.git"
+  },
+  "homepage": "https://github.com/jaysocn/dsh-focus-marks#readme",
+  "bugs": {
+    "url": "https://github.com/jaysocn/dsh-focus-marks/issues"
+  },
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./client/plugin.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "annotation",
+    "highlight",
+    "note"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "files": [
+    "lib",
+    "client",
+    "assets",
+    "cordis.patch.yml",
+    "icon.svg",
+    "LICENSE",
+    "locale",
+    "README.md",
+    "docs"
+  ],
+  "license": "MIT"
+}
